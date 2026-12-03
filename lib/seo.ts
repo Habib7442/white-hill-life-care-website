@@ -3,7 +3,7 @@ import type { Metadata } from "next"
 import type { SiteSettings } from "@/lib/sanity/fetch"
 import { company } from "@/lib/site"
 
-export const productionUrl = "https://whitehilllifecares.vercel.app"
+export const productionUrl = "https://whitehilllifecares.locallify.in"
 
 // Canonical URL for metadata, Open Graph, JSON-LD, sitemap and robots.
 // Defaults to production so a missing env var never leaks localhost into SEO;
