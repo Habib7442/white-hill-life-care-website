@@ -5,7 +5,7 @@ import { company } from "@/lib/site"
 
 export const productionUrl = "https://www.whitehilllifecare.com"
 
-// Canonical URL for metadata, Open Graph, JSON-LD, sitemap and robots.
+// Canonical URL for metadata, Open Graph, JSON-LD sitemap and robots.
 // Defaults to production so a missing env var never leaks localhost into SEO;
 // set NEXT_PUBLIC_SITE_URL=http://localhost:3000 in .env.local for dev.
 export const siteUrl = new URL(process.env.NEXT_PUBLIC_SITE_URL || productionUrl)
